@@ -1,0 +1,181 @@
+body {
+    margin: 0px;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    padding: 15px;
+}
+
+.heading>h1 {
+    color: orange;
+}
+
+.list>ul {
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+}
+
+.list>ul>li>a {
+    text-decoration: none;
+    color: white;
+}
+
+.list>ul>li>a:hover {
+    color: orange;
+}
+
+#Home {
+    height: 640px;
+    background-color: gray;
+    color: white;
+    text-align: center;
+    padding-top: 30px;
+    line-height: 30px;
+}
+
+#Home>button {
+    background-color: orange;
+    border: none;
+    height: 45px;
+    width: 150px;
+    border-radius: 10px;
+    letter-spacing: 4px;
+    padding: 10px;
+}
+
+#Home>button>a {
+    list-style-type: none;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+#Home>button:hover {
+    background-color: orangered;
+}
+
+.sub-content {
+    display: flex;
+    justify-content: space-evenly;
+    line-height: 30px;
+    margin-top: 50px;
+}
+
+.card {
+    height: 200px;
+    text-align: center;
+}
+
+.card>p {
+    background-color: black;
+    width: 400px;
+    margin-left: 430px;
+    border-radius: 10px;
+}
+
+#About {
+    margin: 0px;
+    padding: 10px;
+    text-align: center;
+    background-color: black;
+    height: 500px;
+    color: white;
+
+}
+
+#About>h1 {
+    margin-top: 80px;
+}
+
+#About>p>span {
+    line-height: 60px;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+#Portfolio {
+    padding: 10px;
+    text-align: center;
+    background-color: gray;
+    color: white;
+}
+
+#Portfolio>p {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#Portfolio>p>img {
+    border-radius: 10px;
+}
+
+#Contact {
+    text-align: center;
+    padding: 10px;
+    color: white;
+    height: 500px;
+    background-color: rgb(63, 61, 61);
+}
+
+.form {
+    background-color: rgb(95, 93, 93);
+    width: 350px;
+    border-radius: 10px;
+    margin-left: 450px;
+    height: 360px;
+}
+
+.form>form>input {
+    margin-top: 30px;
+    height: 40px;
+    width: 250px;
+    border-radius: 10px;
+    border: none;
+    background-color: gray;
+    color: white;
+}
+
+.form form>input::placeholder {
+    color: black;
+    text-align: center;
+}
+
+.form form>textarea {
+    width: 250px;
+    height: 60px;
+    border-radius: 10px;
+    background-color: gray;
+    resize: none;
+}
+
+.form form>textarea::placeholder {
+    color: black;
+    text-align: center;
+    padding: 20px;
+}
+
+.form form>button {
+    width: 250px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: orange;
+    border: none;
+}
+
+.form form>button:hover {
+    background-color: orangered;
+}
+
+#footer {
+    background-color: black;
+    color: white;
+    height: 20px;
+    text-align: center;
+    padding: 30px;
+}
